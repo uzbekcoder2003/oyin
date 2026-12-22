@@ -1,0 +1,6 @@
+{
+  "name": "Operation: Last Strike",
+  "description": "Fast-paced 2D arcade run-and-gun action shooter with 5 unique levels, multi-phase bosses, 6 weapons, and local 2-player co-op.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
